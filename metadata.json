@@ -1,0 +1,6 @@
+{
+  "name": "ForgeFlow",
+  "description": "Local-first, multi-threaded automation studio for bulk data cleaning, document & invoice generation, text & PII redaction, and parallel batch workflows—100% offline, private, and free.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
